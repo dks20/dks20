@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Deepak Singh, Agentic AI Engineer">
+  <title>Deepak Singh | Agentic AI Engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B1A"/>
+      <stop offset="0.55" stop-color="#0E1536"/>
+      <stop offset="1" stop-color="#1A0F3D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#818CF8"/>
+    </marker>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <style>
+    .name  { font: 800 64px 'Inter','Segoe UI',Helvetica,Arial,sans-serif; fill:#F8FAFC; letter-spacing:-1px; }
+    .role  { font: 700 30px 'Inter','Segoe UI',Helvetica,Arial,sans-serif; }
+    .hi    { font: 600 15px 'JetBrains Mono','Consolas','DejaVu Sans Mono',monospace; fill:#22D3EE; letter-spacing:3px; }
+    .sub   { font: 400 17px 'Inter','Segoe UI',Helvetica,Arial,sans-serif; fill:#A5B4FC; }
+    .chip  { font: 600 13px 'Inter','Segoe UI',Helvetica,Arial,sans-serif; fill:#E0E7FF; }
+    .node  { font: 700 14px 'Inter','Segoe UI',Helvetica,Arial,sans-serif; fill:#E0E7FF; text-anchor:middle; }
+    .core  { font: 800 15px 'Inter','Segoe UI',Helvetica,Arial,sans-serif; fill:#FFFFFF; text-anchor:middle; }
+    .coreS { font: 500 11px 'JetBrains Mono','Consolas','DejaVu Sans Mono',monospace; fill:#A5B4FC; text-anchor:middle; }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; transform-origin: 1035px 160px; }
+    @keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity:0 } }
+  </style>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <circle cx="1040" cy="150" r="230" fill="url(#glowA)"/>
+  <circle cx="160" cy="300" r="220" fill="url(#glowB)"/>
+  <rect x="0" y="316" width="1280" height="4" fill="url(#accent)"/>
+
+  <!-- Left: intro -->
+  <text x="72" y="92" class="hi">&gt; HELLO_WORLD, I'M<tspan class="blink" fill="#C084FC"> _</tspan></text>
+  <text x="68" y="160" class="name">Deepak Singh</text>
+  <text x="72" y="205" class="role" fill="url(#accent)">Agentic AI Engineer</text>
+  <text x="72" y="238" class="sub">I build LLM agents that plan, call tools, check their own work and ship to production.</text>
+
+  <g transform="translate(72,260)">
+    <rect width="126" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="63" y="20" class="chip" text-anchor="middle">LangGraph</text>
+    <rect x="136" width="138" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="205" y="20" class="chip" text-anchor="middle">Tool Calling</text>
+    <rect x="284" width="80" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="324" y="20" class="chip" text-anchor="middle">RAG</text>
+    <rect x="374" width="80" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="414" y="20" class="chip" text-anchor="middle">MCP</text>
+    <rect x="464" width="160" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="544" y="20" class="chip" text-anchor="middle">Browser Agents</text>
+  </g>
+
+  <!-- Right: agent loop -->
+  <g>
+    <circle cx="1035" cy="160" r="98" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+    <path id="loop" d="M1035 62 A98 98 0 1 1 1034.9 62" fill="none" stroke="none"/>
+    <circle r="5" fill="#22D3EE">
+      <animateMotion dur="6s" repeatCount="indefinite" rotate="auto"><mpath href="#loop"/></animateMotion>
+    </circle>
+    <circle r="9" fill="#22D3EE" filter="url(#soft)" opacity="0.8">
+      <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#loop"/></animateMotion>
+    </circle>
+
+    <g class="pulse">
+      <circle cx="1035" cy="160" r="46" fill="#312E81" fill-opacity="0.8" stroke="url(#accent)" stroke-width="2.5"/>
+    </g>
+    <text x="1035" y="158" class="core">LLM Agent</text>
+    <text x="1035" y="176" class="coreS">state + memory</text>
+
+    <g>
+      <rect x="990" y="44" width="90" height="34" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-width="1.5"/>
+      <text x="1035" y="66" class="node">Plan</text>
+    </g>
+    <g>
+      <rect x="1088" y="143" width="90" height="34" rx="10" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+      <text x="1133" y="165" class="node">Act</text>
+    </g>
+    <g>
+      <rect x="990" y="242" width="90" height="34" rx="10" fill="#0F172A" stroke="#A78BFA" stroke-width="1.5"/>
+      <text x="1035" y="264" class="node">Observe</text>
+    </g>
+    <g>
+      <rect x="892" y="143" width="90" height="34" rx="10" fill="#0F172A" stroke="#C084FC" stroke-width="1.5"/>
+      <text x="937" y="165" class="node">Verify</text>
+    </g>
+  </g>
+</svg>
