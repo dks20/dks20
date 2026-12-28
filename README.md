@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/deepakkumar2097"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20AI%20Engineer%20roles-22D3EE?style=for-the-badge&labelColor=0E1536" alt="Open to remote AI Engineer roles" />
+  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20%7C%20Forward%20Deployed%20Engineer-22D3EE?style=for-the-badge&labelColor=0E1536" alt="Open to AI Engineer and Forward Deployed Engineer roles" />
   <img src="https://komarev.com/ghpvc/?username=dks20&label=Profile%20views&color=818CF8&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=Building+AI+agents+with+LangGraph+%26+LangChain;Browser+automation+with+Playwright+%2B+Vision+LLMs;Hybrid+RAG%3A+ChromaDB+%2B+BM25+%2B+reranking;Evals%2C+guardrails+and+MCP+tooling" alt="Building AI agents with LangGraph and LangChain" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=Building+AI+agents+with+LangGraph+%26+LangChain;Browser+automation+with+Playwright+%2B+Vision+LLMs;Hybrid+RAG%3A+ChromaDB+%2B+BM25+%2B+reranking;Evals%2C+guardrails+and+MCP+tooling;Open+to+Forward+Deployed+Engineer+roles" alt="Building AI agents with LangGraph and LangChain" />
 </p>
 
 ---
@@ -124,7 +124,7 @@
 
 ## 🤝 Let's connect
 
-I'm open to **AI Engineer / Agentic AI Engineer** roles. The best way to reach me is on [LinkedIn](https://linkedin.com/in/deepakkumar2097).
+I'm open to **AI Engineer, Agentic AI Engineer and Forward Deployed Engineer** roles. The best way to reach me is on [LinkedIn](https://linkedin.com/in/deepakkumar2097).
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:818CF8,100:C084FC&height=110&section=footer" alt="" width="100%" />
